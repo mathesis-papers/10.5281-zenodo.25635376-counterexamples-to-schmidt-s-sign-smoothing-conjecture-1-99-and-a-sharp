@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Counterexamples to Schmidt's sign-smoothing conjecture 1.99 and a sharp threshold for uniform oscillation"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-25"
+version: "5"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/schmidt-sign-smoothing?version=5"
+license: "CC-BY-4.0"

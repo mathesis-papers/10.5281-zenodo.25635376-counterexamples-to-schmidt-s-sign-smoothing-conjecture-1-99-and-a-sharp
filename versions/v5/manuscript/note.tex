@@ -1,0 +1,360 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Counterexamples to Schmidt's sign-smoothing conjecture 1.99 and a sharp threshold for uniform oscillation},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Dirichlet inverses and partition convolutions; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Counterexamples to Schmidt's sign-smoothing conjecture 1.99\\
+and a sharp threshold for uniform oscillation}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{25 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+The Trureturing prime-pair construction (Codex via loning) of 1 December 2026 \cite{pairs}
+refutes all four parts of Schmidt's Conjecture~1.99
+(\href{https://arxiv.org/abs/2209.12287v1}{arXiv:2209.12287v1},
+Appendix~A.1, pp.~90--91) by forcing opposite signs at arbitrarily large odd indices.
+We extend the construction from finite families to possibly infinite families of real kernels with $K(0)=1$ and a common bound on each coefficient. Fix $\alpha,\beta\ge0$
+and impose $|K(m)|\le m^\alpha$ for $m\ge1$. A nonvanishing completely
+multiplicative integer-valued $f$, positive on odd integers and satisfying $|f(n)|\le n^\beta$,
+can make the convolutions of its Dirichlet inverse with all
+such kernels take both signs at common odd indices beyond every cutoff
+exactly when $\beta>2\alpha+1$.
+\end{abstract}
+
+\section{The sign predictions}
+Can convolution with a partition sequence suppress the sign changes of
+a Dirichlet inverse? Schmidt's tables \cite[Tables A.1--A.5]{thesis}
+suggest this in examples. The counterexamples in \cite[Codex via loning]{pairs}
+give unbounded oscillation. We find the sharp growth exponent when
+the same indices must work for a whole family of kernels.
+
+Write $[x^n]$ for coefficient extraction. Following Schmidt
+\cite[Definitions 1.96--1.98, p.~90]{thesis}, put, for $n\ge0$,
+\[
+ p_1(n)=[x^n]\prod_{m\ge1}(1+x^m),\qquad
+ p_2(n)=[x^n]\prod_{m\ge1}(1+x^m)^{-1}.
+\]
+Only factors with $m\le n$ affect these coefficients, and $p_1(0)=p_2(0)=1$.
+For an arithmetic function $g$ on the positive integers, set
+\[
+ s_1[g](n)=\sum_{j=1}^n g(j)p_1(n-j),\qquad
+ s_2[g](n)=(-1)^n\sum_{j=1}^n g(j)p_2(n-j).
+\]
+For $i=1,2$, let $M_i[g]$ be the supremum of the positive integers $N$
+for which the sign of $s_i[g]$ is not constant on $n\ge N$.
+The Dirichlet inverse $g=f^{-1}$ satisfies
+$\sum_{d\mid n} f(d)g(n/d)=\mathbf1_{n=1}$, where the right side is $1$
+at $n=1$ and $0$ elsewhere.
+
+Schmidt's Conjecture~1.99 \cite[Appendix A.1, pp.~90--91]{thesis}
+begins ``Suppose that $f$ is a non-constant Dirichlet invertible function.''
+We quote the four boundedness claims.
+\begin{quote}
+``If $f(n)$ has constant sign for all $n\ge1$, then\\
+(C.1) $M_1[f^{-1}]$ is bounded, \ldots\quad
+(C.2) $M_2[f^{-1}]$ is bounded, \ldots''
+
+\smallskip
+``If $\{-1,1\}\subseteq\{\operatorname{sgn}(f(n)):n\ge1\}$, i.e.,
+$f(n)$ oscillates in sign over the positive integers, then\\
+(C.3) $M_1[f^{-1}]$ is bounded, \ldots\quad
+(C.4) $M_2[f^{-1}]$ is bounded, \ldots''
+\end{quote}
+
+\newpage
+\section{Common indices for families of kernels}
+For odd primes $p<r$, the M\"obius function takes the values $-1$ at $p$
+and $+1$ at $pr$. Equal prime weights force opposite signs of growing
+magnitude for Schmidt's two kernels and work for any finite family of real
+lower triangular arrays with positive diagonal \cite[Codex via loning, lines 54--116]{pairs}.
+A common bound on each coefficient lets us treat even uncountable families
+with arbitrary margins.
+
+\begin{theorem}\label{thm:main}
+Fix $b\in\{1,-1\}$ and a function $A$ from the positive integers to the
+nonnegative reals. For each integer $t\ge1$, let $H_t$ be any nonnegative
+real sequence on the positive integers.
+There is a nonconstant completely multiplicative function $f$ on the
+positive integers with values in $\mathbb Z\setminus\{0\}$, $f(1)=1$, $f(2)=b$ and
+$f$ positive on odd integers. There are odd primes
+$u_1<r_1<u_2<r_2<\cdots$ with $u_{t+1}>u_t r_t$ such that, for
+$g=f^{-1}$ under Dirichlet convolution and every real sequence $K$
+with $K(0)=1$ and $|K(m)|\le H_t(m)$ for $m\ge1$, the sums
+$C_K(n)=\sum_{j=1}^n g(j)K(n-j)$ satisfy at stage $t$
+\[
+ C_K(u_t)<-A(u_t),\qquad C_K(u_t r_t)>A(u_t r_t).
+\]
+\end{theorem}
+
+\begin{proof}
+We adapt the two-row argument of \cite[Codex via loning]{pairs}.
+Assign nonzero integers to primes and extend by complete multiplicativity
+with $f(1)=1$. Then $g(j)=\mu(j)f(j)$ for the M\"obius function $\mu$, since
+\[
+ \sum_{d\mid n} f(n/d)\mu(d)f(d)=f(n)\sum_{d\mid n}\mu(d)=\mathbf1_{n=1}.
+\]
+Start with $f(2)=b$ and every odd prime value equal to $1$.
+At stage $t$ let $p=u_t<r=r_t$ be the next two primes above the preceding
+product (above $2$ initially). Write $g_0$ for the current inverse and put
+\[
+ R(n)=\sum_{1\le j<n}|g_0(j)|H_t(n-j).
+\]
+Choose an integer $T>\max\{1,R(p)+A(p),R(pr)+A(pr)\}$ and set
+$f(p)=f(r)=T$. At $p$ the last term is $-T$ and earlier terms are
+unchanged. At $pr$ the last term is $T^2$. Each squarefree $j<pr$ contains
+at most one of the two primes, to exponent one. On nonsquarefree indices
+both inverses vanish. Hence $|g(j)|\le T|g_0(j)|$ for $j<pr$, giving
+\[
+ C_K(p)\le R(p)-T<-A(p),\qquad
+ C_K(pr)\ge T(T-R(pr))>A(pr).
+\]
+Freeze all prime values through $pr$. Later changes leave all terms up to
+$pr$ intact. The products increase without bound, so this defines one
+function with every required inequality. The new weights exceed one.
+\end{proof}
+\begin{corollary}
+For any countable nonempty family of real sequences $K$ on the nonnegative
+integers with $K(0)=1$, there is a nonconstant positive completely
+multiplicative integer function $f$ such that each sum
+$\sum_{j=1}^n f^{-1}(j)K(n-j)$, using the Dirichlet inverse, is unbounded
+above and below on odd $n$. The same holds for a single completely
+multiplicative integer function taking both signs.
+\end{corollary}
+\begin{proof}
+List the kernels with repetitions if necessary. Use $A(n)=n$ and take
+$H_t(m)$ to be the largest absolute value at $m$ among the first $t$
+kernels. Each kernel is included from some stage onward. Take $b=1$
+and $b=-1$ in turn.
+\end{proof}
+
+\paragraph{Schmidt's kernels.}
+For $p_1,p_2$ we recover the oscillation in \cite[Codex via loning]{pairs}.
+On odd indices $s_2$ negates the convolution. Hence both transforms
+are unbounded above and below for each input. Every cutoff fails,
+refuting (C.1) and (C.2) for $b=1$ and (C.3) and (C.4) for $b=-1$.
+
+\newpage
+\section{A sharp growth threshold}
+At an odd index $n>1$ where every convolution is positive, the least prime
+factor of $n$ limits how much the last term can outweigh the earlier ones.
+
+\begin{theorem}\label{sharp}
+Fix $\alpha,\beta\ge0$ and $b\in\{1,-1\}$. Consider all real sequences
+$K$ on the nonnegative integers with $K(0)=1$ and $|K(m)|\le m^\alpha$
+for $m\ge1$. For an arithmetic function $f$ with $f(1)=1$ put
+$C_K(n)=\sum_{j=1}^n f^{-1}(j)K(n-j)$ using the Dirichlet inverse.
+There exists a nonconstant completely multiplicative $f$ on the positive
+integers with values in $\mathbb Z\setminus\{0\}$, $f(1)=1$, $f(2)=b$, positive on
+odd integers and satisfying $|f(n)|\le n^\beta$, such that for every $N$
+there are odd $u,v>N$ with
+\[
+ C_K(u)<0<C_K(v)\quad\text{for every such }K,
+\]
+if and only if $\beta>2\alpha+1$. In that case one can take $u=p$, $v=pr$
+for odd primes $p<r<2p$, with $C_K(p)/p^\beta\to-1$ and
+$C_K(pr)/(pr)^\beta\to1$ uniformly in $K$ along the chosen pairs.
+\end{theorem}
+
+\begin{proof}
+Write $g=\mu f=f^{-1}$ as in Theorem~1. The smallest possible $C_K(n)$ is
+\begin{equation}\label{min}
+ g(n)-\sum_{1\le j<n}|g(j)|(n-j)^\alpha,
+\end{equation}
+since one can choose $K(n-j)=-\operatorname{sgn}(g(j))(n-j)^\alpha$
+independently for each $j<n$, taking $\operatorname{sgn}(0)=0$.
+
+\emph{Sufficiency.}
+Suppose $\beta>2\alpha+1$. Repeat the construction of
+\cite[Codex via loning]{pairs}, spacing the pairs farther apart and giving each new
+prime $\ell$ weight $\lfloor\ell^\beta\rfloor$. Set $f(2)=b$ and give
+every unpaired odd prime weight one. Complete multiplicativity gives the required
+growth bound. At each stage let $B$ be the product of the absolute weights
+already assigned. On squarefree arguments the old weights contribute at
+most $B$. Take a large odd prime $p$ beyond all previous products
+and a prime $p<r<2p$ by Bertrand's postulate.
+
+At $p$ the sum in \eqref{min} is at most $Bp^{1+\alpha}$.
+Below $pr$ fewer than $p+r$ indices are multiples of either new prime,
+and no positive index is divisible by both. Thus
+\[
+ |C_K(pr)-g(pr)|\le B(pr)^\alpha\bigl(pr+(p+r)(2p)^\beta\bigr).
+\]
+After division by $p^\beta$ and $(pr)^\beta$, respectively, the two errors are
+\[
+ O(Bp^{1+\alpha-\beta})\qquad\text{and}\qquad
+ O\bigl(B(p^{2+2\alpha-2\beta}+p^{1+2\alpha-\beta})\bigr).
+\]
+ All exponents of $p$
+are negative, so for fixed $B$ these bounds tend to zero.
+At stage $t$ choose $p$ so both ratios are below $1/t$.
+The last terms are $-\lfloor p^\beta\rfloor$ and
+$\lfloor p^\beta\rfloor\lfloor r^\beta\rfloor$. Later stages preserve both
+rows, proving the uniform limits and hence the strict signs for large $t$.
+
+\emph{A lower bound for the earlier terms.}
+Put $S(x)=\sum_{1\le k\le x}|g(k)|$. At least $cx$ integers up to $x$
+are squarefree for all large $x$, with $c=1/8$. Indeed, the number
+excluded is at most $x\sum_{d\ge2}d^{-2}\le 3x/4$ by integral comparison.
+Thus $S(x)\ge cx$ since $|f(k)|\ge1$. We claim that
+\begin{equation}\label{mean}
+ |f(q)|\ge a q \text{ for infinitely many primes }q
+ \text{ and some fixed }a>0\quad\Longrightarrow\quad S(x)/x\to\infty.
+\end{equation}
+Take any finite set of these primes large enough that
+$|f(q)|-1\ge aq/2$ and $1/q<c/2$. For each such $q$, at least
+$cx/(2q)$ integers up to $x$ are squarefree multiples of $q$ for large
+$x$, by counting squarefree integers up to $x/q$ and discarding multiples
+of $q$. On squarefree $k$, expanding the product of $1+(|f(q)|-1)$
+over prime divisors gives $|f(k)|\ge\sum_{q\mid k,\ q\ {\rm prime}}(|f(q)|-1)$.
+Thus each selected prime contributes at least $acx/4$ to this lower bound
+for $S(x)$. The set can be arbitrarily large, proving \eqref{mean}.
+
+\newpage
+\emph{Necessity.}
+Suppose $\beta\le2\alpha+1$ and take arbitrarily large odd $n$ with
+$C_K(n)>0$ for all $K$. By \eqref{min}, $g(n)>0$, so $n>1$ is squarefree
+with an even number of prime factors. If $\alpha>0$, let $p$ be its
+least prime factor and $d=n/p$. Then $n\ge p^2$. Every positive integer $k\le p/2$ is
+coprime to $d$, so $|g(dk)|=|g(d)||g(k)|$.
+For these indices $n-dk\ge n/2$, and $g(n)=f(p)|g(d)|$.
+Keeping only $j=dk$ for $1\le k\le p/2$ in the sum in \eqref{min}
+and cancelling
+$|g(d)|$ gives
+\[
+ p^{2\alpha+1}\ge f(p)>(n/2)^\alpha S(p/2)
+ \ge (p^2/2)^\alpha S(p/2).
+\]
+Since $S(p/2)\ge1$, $p$ must tend to infinity with $n$. Now
+$S(p/2)\ge cp/2$ gives $f(p)\ge a p$ with $a=c/2^{1+\alpha}$ along
+these primes. By \eqref{mean}, $S(p/2)/p$ tends to infinity,
+contradicting the display.
+
+If $\alpha=0$, then $n\ge f(n)>S(n-1)\ge cn/2$ for large $n$.
+Each prime $q\mid n$ satisfies $f(q)/q\ge c/2$, since the product of
+these ratios is at least $c/2$ and each is at most one. Infinitely many
+such primes occur because the $n$ are squarefree. Again \eqref{mean}
+contradicts the upper bound on $S(n-1)$.
+\end{proof}
+
+\section{Examples for the two partition kernels}
+The threshold in Theorem~\ref{sharp} concerns a full class of kernels.
+For Schmidt's fixed pair, we illustrate the prime construction and then
+give a bounded signed input by a different argument.
+\paragraph{The first pair.}
+For the sign inequalities alone take $A=0$ and
+$H_t(m)=\max\{|p_1(m)|,|p_2(m)|\}$ at every stage. We may also require
+$T>p(1+|p_2(p)|)$. For $p=3$, $r=5$ we have $|g_0(j)|=|\mu(j)|$.
+Write $H=H_t$. Expanding the two products through degree $14$ gives
+\[
+ (H(1),\ldots,H(14))=(1,1,2,2,3,4,5,6,8,10,12,15,18,22).
+\]
+Thus $R(3)=2$. Summing over the squarefree indices
+$1,2,3,5,6,7,10,11,13,14$ gives
+\[
+ R(15)=22+18+15+10+8+6+3+2+1+1=86.
+\]
+Taking $T=87$ and substituting $g(j)=\mu(j)f(j)$ in the two sums gives
+\[
+\begin{array}{c|rr|rr}
+ b & s_1[g](3)&s_1[g](15)&s_2[g](3)&s_2[g](15)\\ \hline
+ 1&-87&6347&86&-6875\\
+ -1&-85&4467&88&-7393
+\end{array}
+\]
+
+\paragraph{Growth assumptions.}
+Schmidt \cite[pp.~2--3, (3a)--(3b) and (5a)--(5b)]{magic} writes
+$q=p_1$, $q^\ast=p_2$, $c_1=s_1$ and $c_2[g](n)=(-1)^n s_2[g](n)$.
+Schmidt reports a failure of alternation for a fast-growing input
+\cite[Table A.4, p.~7]{magic}. The table shows six rows.
+The prime pairs in \cite[Codex via loning]{pairs} give sign changes beyond every cutoff
+and allow arbitrarily fast growth along the chosen primes. Here
+$T>p(1+|p_2(p)|)$ already places the examples outside the growth
+assumption $f(n)\ll q^\ast(n)$ in Theorem~1.4 \cite[p.~3]{magic},
+even in absolute value. That theorem also assumes $f(n)\ge1$.
+
+\newpage
+\paragraph{A bounded signed example.}
+For (C.3) and (C.4) take $f(n)=(-1)^{v_2(n)}$, where $v_2(n)$ counts
+factors of $2$ with multiplicity. This $f$ is completely multiplicative.
+On squarefree integers $f(n)=(-1)^{n-1}$, so its inverse satisfies
+$g(n)=(-1)^{n-1}\mu(n)$ everywhere. Put $M(x)=\sum_{n\ge1}\mu(n)x^n$
+and $P_i(x)=\sum_{n\ge0}p_i(n)x^n$. Absolute convergence for $|x|<1$
+gives
+\[
+ \sum_{n\ge1}s_1[g](n)x^n=-P_1(x)M(-x),\qquad
+ \sum_{n\ge1}s_2[g](n)x^n=-P_2(-x)M(x).
+\]
+Delange \cite[\S\S5.1--5.2, pp.~64--65]{del} proves that both $M(x)$ and
+$M(-x)$ are unbounded in both directions as $x\uparrow1$.
+For $0<x<1$ we have
+\[
+ P_1(x)\ge\frac{1}{1-x}, \qquad
+ P_2(-x)=\prod_{\substack{m\ge1\\m\ {\rm odd}}}(1+x^m)
+ \ge 1+\frac{x}{1-x^2}.
+\]
+For the identity, cancel the even factors in
+$P_2(z)=\prod_{m\ge1}(1-z^m)/(1-z^{2m})$ and set $z=-x$.
+The lower bounds retain the constant and all single-factor terms.
+Both $(1-x)P_1(x)$ and $(1-x)P_2(-x)$ are therefore bounded away
+from zero near $1$. It follows that each of the two displayed generating
+series, even after multiplication by $1-x$, is unbounded in both directions.
+If its coefficients were bounded above by $D$, the scaled series would
+be at most $Dx$. A lower bound would work in the same way.
+Thus each transform of this fixed signed input is unbounded above and below.
+
+\paragraph{Formal statement.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/9ee688f4c3402c255d408142b29a91562df0628a/D5/S3/Arith/DirichletInverse/SchmidtSignSmoothing.lean}{\texttt{SchmidtSignSmoothing.lean}},
+\href{https://github.com/the-omega-institute/trureturing/blob/9ee688f4c3402c255d408142b29a91562df0628a/D5/S3/Arith/DirichletInverse/SchmidtSignSmoothing.lean\#L577-L582}{\texttt{conjecture\_1\_99\_counterexamples}} gives both kinds of
+completely multiplicative witnesses, their Dirichlet inverses, both strict
+signs beyond every cutoff for each transform, and unbounded sets of failed
+cutoffs. The auxiliary proof \href{https://github.com/the-omega-institute/trureturing/blob/9ee688f4c3402c255d408142b29a91562df0628a/D5/S3/Arith/DirichletInverse/SchmidtSignSmoothing.lean\#L361-L369}{\texttt{exists\_for\_kernels}} supplies the
+common prime and product indices for two integer kernels with constant
+term $1$.
+The written proof \cite[Codex via loning]{pairs} gives the two-kernel magnitude bounds.
+Theorems~1 and~\ref{sharp}, Corollary~2, the growth comparison
+and the bounded signed example have written proofs. The table is a finite calculation.
+
+\begin{thebibliography}{9}
+\bibitem{thesis}
+Maxie Dion Schmidt, \emph{Factorization theorems and canonical representations
+for generating functions of special sums}, Ph.D. dissertation, Georgia
+Institute of Technology, 2022.
+\href{https://arxiv.org/abs/2209.12287v1}{arXiv:2209.12287v1}.
+\bibitem{magic}
+Maxie Dion Schmidt, \emph{Magic partition functions: Sign smoothing
+convolutions with Dirichlet invertible arithmetic functions}, 2026.
+\href{https://arxiv.org/abs/2603.06890v1}{arXiv:2603.06890v1}.
+\bibitem{del}
+Hubert Delange, \emph{Sur certaines s\'eries enti\`eres particuli\`eres},
+Acta Arithmetica 92 (2000), 59--70.
+\href{https://doi.org/10.4064/aa-92-1-59-70}{doi:10.4064/aa-92-1-59-70}.
+\bibitem{pairs}
+Trureturing (Codex via loning), \emph{Completely multiplicative counterexamples to
+Schmidt's Conjecture 1.99}, 1 December 2026, public proof (12:21 UTC),
+\emph{Forcing opposite signs at two indices} and \emph{A single pair of functions
+for all cutoffs}. See also the
+\href{https://github.com/the-omega-institute/trureturing/blob/52a17840a730a46f146c4838bfda9756edbd121e/Problems/schmidt-2022-sign-smoothing-conjecture-1-99.md\#L54-L116}{written theorem and proof, lines 54--116}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

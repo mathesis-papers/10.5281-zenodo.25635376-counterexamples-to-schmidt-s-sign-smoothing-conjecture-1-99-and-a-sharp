@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 82521,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "4afbc74b2b190cffc88a946e52963118fc8b5d020cb7017cd9a0b1bd5f5c6275",
+      "sha256": "4afbc74b2b190cffc88a946e52963118fc8b5d020cb7017cd9a0b1bd5f5c6275"
+    },
+    "source": {
+      "bytes": 7706,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "f3a8ffa65054c66437cf4905e0aedb1521c9b96c127617a99956018be5cb9872",
+      "sha256": "f3a8ffa65054c66437cf4905e0aedb1521c9b96c127617a99956018be5cb9872"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The Trureturing prime-pair construction (Codex via loning) of 1 December 2026 (Completely multiplicative counterexamples to Schmidt’s Conjecture 1.99) refutes all four parts of Schmidt's Conjecture 1.99 (arXiv:2209.12287v1, Appendix A.1, pp. 90–91) by forcing opposite signs at arbitrarily large odd indices. We extend the construction from finite families to possibly infinite families of real kernels with K(0)=1 and a common bound on each coefficient. Fix α, β ≥ 0 and impose |K(m)| ≤ m^α for m ≥ 1. A nonvanishing completely multiplicative integer-valued f, positive on odd integers and satisfying |f(n)| ≤ n^β, can make the convolutions of its Dirichlet inverse with all such kernels take both signs at common odd indices beyond every cutoff exactly when β > 2α+1.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 5,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "9ee688f4c3402c255d408142b29a91562df0628a",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/9ee688f4c3402c255d408142b29a91562df0628a/D5/S3/Arith/DirichletInverse/SchmidtSignSmoothing.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 82521,
+      "sha256": "4afbc74b2b190cffc88a946e52963118fc8b5d020cb7017cd9a0b1bd5f5c6275",
+      "url": "/api/v1/collected-papers/schmidt-sign-smoothing/files/pdf?version=5"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-25T16:20:44.644485639Z",
+    "record": "schmidt-sign-smoothing",
+    "repository_name": "10.5281-zenodo.25635376-counterexamples-to-schmidt-s-sign-smoothing-conjecture-1-99-and-a-sharp",
+    "source": {
+      "bytes": 7706,
+      "sha256": "f3a8ffa65054c66437cf4905e0aedb1521c9b96c127617a99956018be5cb9872",
+      "url": "/api/v1/collected-papers/schmidt-sign-smoothing/files/source?version=5"
+    },
+    "title": "Counterexamples to Schmidt's sign-smoothing conjecture 1.99 and a sharp threshold for uniform oscillation",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-25T16:20:44.644485639Z",
+        "revision": "5",
+        "version": 5,
+        "version_label": null
+      }
+    ],
+    "work": "schmidt-sign-smoothing"
+  }
+}
