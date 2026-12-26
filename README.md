@@ -5,13 +5,15 @@
 The Trureturing prime-pair construction (Codex via loning) of 1 December 2026 (Completely multiplicative counterexamples to Schmidt’s Conjecture 1.99) refutes all four parts of Schmidt's Conjecture 1.99 (arXiv:2209.12287v1, Appendix A.1, pp. 90–91) by forcing opposite signs at arbitrarily large odd indices. We extend the construction from finite families to possibly infinite families of real kernels with K(0)=1 and a common bound on each coefficient. Fix α, β ≥ 0 and impose |K(m)| ≤ m^α for m ≥ 1. A nonvanishing completely multiplicative integer-valued f, positive on odd integers and satisfying |f(n)| ≤ n^β, can make the convolutions of its Dirichlet inverse with all such kernels take both signs at common odd indices beyond every cutoff exactly when β > 2α+1.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25635377](https://doi.org/10.5281/zenodo.25635377)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25635376](https://doi.org/10.5281/zenodo.25635376)
 - License: CC-BY-4.0
 - Version: 5
 - Mathesis record: [schmidt-sign-smoothing](https://mathesis-omega-research.apps.chrono-ai.fun/papers/schmidt-sign-smoothing?version=5)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Counterexamples to Schmidt's sign-smoothing conjecture 1.99 and a sharp threshold for uniform oscillation. Mathesis, version 5. https://mathesis-omega-research.apps.chrono-ai.fun/papers/schmidt-sign-smoothing?version=5
+Haobo Ma, Wenlin Zhang (2026). Counterexamples to Schmidt's sign-smoothing conjecture 1.99 and a sharp threshold for uniform oscillation. Mathesis, version 5. https://doi.org/10.5281/zenodo.25635377
 
 ## Statement progress
 
